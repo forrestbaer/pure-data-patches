@@ -15,6 +15,7 @@ A collection of PD abstractions I've built and use. ELSE/Cyclone Required.
 - mpd218 : Akai MPD218 controller abstraction
 - phase8~ : 8 stage phaser with regen
 - qenv~ : quadratic envelope, exponential, from acreil
+- quant : 12 note western half-step quantizer
 - satcurve : draw, or pass a function to draw a waveshaping curve and listen
 - scaleit : scale a float range to another float range
 - scream!~ : humans screaming, sample player similar to amen~
