@@ -85,7 +85,7 @@
 #X connect 17 0 3 0;
 #X coords 0 0 1 1 161 19 2 346 141;
 #X restore 817 142 pd fileselect;
-#X obj 817 166 scope~ 181 73 8 3 64 -1 1 0 0 0 0 #e1e1e1 #191919 #696969 0 empty 1 0 1 1 1 1 1;
+#X obj 817 166 scope~ 181 73 2 3 256 -1 1 0 0 0 0 #e1e1e1 #191919 #696969 0 empty 1 0 1 1 1 1 1;
 #X obj 432 441 wt~ \$0-wt;
 #X obj 571 142 inlet note;
 #X obj 571 229 +;
@@ -105,6 +105,9 @@
 #X obj 1112 27 inlet detune;
 #X obj 1112 65 scaleit 0 127 0 1;
 #X obj 1002 65 scaleit 0 127 1 100;
+#X obj 1190 105 loadbang;
+#X msg 1051 105 1;
+#X msg 1190 142 40;
 #X connect 0 0 5 0 32.................G.........vA.........3.....;
 #X connect 2 0 11 0 32.................D....z0+++OA....c8+++y.....;
 #X connect 2 0 13 0;
@@ -171,4 +174,8 @@
 #X connect 58 0 59 0;
 #X connect 59 0 51 0;
 #X connect 60 0 12 0;
+#X connect 61 0 63 0;
+#X connect 61 0 62 0;
+#X connect 62 0 12 0;
+#X connect 63 0 50 0;
 #X coords 0 533 1 532 297 108 2 814 137;
