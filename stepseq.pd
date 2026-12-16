@@ -2,7 +2,7 @@
 #X obj 137 316 + 1;
 #X obj 95 316 f 0;
 #X floatatom 95 407 5 0 0 0 - - - 12;
-#X obj 251 353 multi.vsl 289 103 21 108 16 \$0-seq empty empty 25 25 25 90 90 90 225 225 225 1 0 1 0 0;
+#X obj 251 353 multi.vsl 289 103 21 108 16 \$0-seq empty empty 23 23 23 119 119 119 204 204 204 1 0 1 0 0;
 #N canvas 0 0 450 250 (subpatch) 0;
 #X array \$0-seq 16 float 2;
 #A color 0;
@@ -15,7 +15,7 @@
 #X obj 334 613 r \$0-trig;
 #X obj 137 215 inlet reset;
 #X msg 139 256 0;
-#X obj 251 459 hradio 18 1 0 16 empty empty empty 0 -8 0 10 #191919 #e1e1e1 #e1e1e1 0;
+#X obj 251 459 hradio 18 1 0 16 empty empty empty 0 -8 0 10 #191919 #dcdec2 #e1e1e1 0;
 #X obj 95 362 % 16;
 #X obj 251 328 nbx 2 18 1 16 0 0 empty empty empty 0 -8 0 10 #191919 #e1e1e1 #e1e1e1 0 256;
 #X text 287 327 steps;
@@ -85,6 +85,7 @@
 #X connect 17 0 7 0;
 #X restore 251 127 pd random;
 #X obj 431 275 inlet divisor;
+#X obj 483 328 note 58 16 Iosevka empty 3 0 0 0 0 220 222 194 1 1 " STEP SEQ ";
 #X connect 0 0 1 1 48.................H.....7+++OB.....++++O9+++u3++++i++++K9+++u6++++;
 #X connect 1 0 0 0 48.................H....n9+++OB....p++++O9+++uJ....i++++qB...f6++++;
 #X connect 1 0 12 0 32.................N.........fC.........rA....;
