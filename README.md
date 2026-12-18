@@ -24,4 +24,5 @@ A collection of PD abstractions I've built and use. ELSE/Cyclone Required.
 - stepseq : a step sequencer with master division, reset, 1-16 steps
 - tapedelay~ : a simple tape-delay
 - tapmult : tap-tempo with multiplier, kinda like a pll for bangs
+- trigger16 : a 16 step trigger sequencer with reset
 - wtosc~ : 64x256 sample 44.1khz wavetable loader/visualizer
