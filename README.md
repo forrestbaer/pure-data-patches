@@ -3,6 +3,7 @@
 A collection of PD abstractions I've built and use. ELSE/Cyclone Required.
 
 - amen~ : An Amen break player/looper
+- basimilus~ : A Basimilus Iteritas Alter emulation
 - bjt-npn : BJT NPN Transistor Abstraction
 - bounce~ : A bouncing signal, feed it a length
 - burst : burst generator using ms, trigger and burst steps
