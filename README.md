@@ -8,6 +8,7 @@ A collection of PD abstractions I've built and use. ELSE/Cyclone Required.
 - bounce~ : A bouncing signal, feed it a length
 - burst : burst generator using ms, trigger and burst steps
 - capacitor : Resistor-Capacitor RC Filter, feed it uF and Resistance
+- elefo : dual lfos with tap tempo and a ring mod out
 - every : bang every X
 - lfsr~ : An 8 stage Linear Feedback Shift Register (lfsr)
 - lorenzfo~ : Lorenz Attractor with X, Y, Z outputs, LFO to audio rate
